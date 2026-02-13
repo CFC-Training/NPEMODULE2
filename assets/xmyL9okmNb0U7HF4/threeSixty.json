@@ -1,0 +1,32 @@
+{
+  "version": "3.105.35604.0",
+  "course_id": "5cmOe91tTZ3_course_id",
+  "title": "Bridging the enterprise-NGO mindset",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Quantitative data - Oscar and Sarah"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6n9pMtfKW5r",
+      "title": "convo part 1",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6XhtY8VAwdw",
+      "title": "convo part 2",
+      "scene_index": "1.2"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 980,
+    "height": 634
+  },
+  "stage": {
+    "width": 960,
+    "height": 540
+  }
+}

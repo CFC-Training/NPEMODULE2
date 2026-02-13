@@ -1,0 +1,27 @@
+{
+  "version": "3.105.35604.0",
+  "course_id": "6D4jkFWiskj",
+  "title": "scoring NPE ideas",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Intro Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6AvAROWw2S9",
+      "title": "Try scoring yourself",
+      "scene_index": "1.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1760,
+    "height": 962
+  },
+  "stage": {
+    "width": 1500,
+    "height": 844
+  }
+}
